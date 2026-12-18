@@ -2,7 +2,6 @@
 
 ## Project Overview
 
-EPAM TechOrda — Module 6: Cloud Security Architectures
 Practical Task 2: Design a Secure VPC with Subnets and Routing Rules.
 
 This project demonstrates the deployment of two AWS VPC
